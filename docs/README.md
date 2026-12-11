@@ -1,3 +1,3 @@
 # Documentation
 
-Add the exported **Cloud Security Deployment Guide** here as `Cloud-Security-Deployment-Guide.pdf`.
+Cloud Security Deployment Guide for the project (PDF)
