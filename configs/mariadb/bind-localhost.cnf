@@ -1,0 +1,4 @@
+# /etc/my.cnf.d/bind-localhost.cnf
+# MariaDB accepts connections from the local machine only.
+[mysqld]
+bind-address=127.0.0.1
